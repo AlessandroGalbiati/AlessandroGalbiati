@@ -1,16 +1,19 @@
-## Hi there 👋
+### Hi there 👋, I'm Alessandro!
 
-<!--
-**AlessandroGalbiati/AlessandroGalbiati** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+My journey in statistics began with a simple curiosity for finding patterns. As a student, I now apply my skills in data analysis, statistical modeling, and machine learning to academic projects and beyond. My goal is to transform complex challenges into clear, actionable insights by leveraging my expertise in statistical modeling and data analysis using tools like R and Python.
 
-Here are some ideas to get you started:
+This space is where I document my statistical journey. It's both a living portfolio and a resource to share my work and insights with the community.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### My Skills
+
+Here is an overview of the technologies and methodologies I use:
+
+* **Programming Languages:** R, Python
+* **Libraries & Frameworks:**
+    * **R:** `Tidyverse`, `caret`
+    * **Python:** `pandas`, `NumPy`, `scikit-learn`, `seaborn`
+* **Statistical Methods:** Regression Analysis, Hypothesis Testing, Cluster Analysis, Bayesian Analysis, Generalized Linear Modelling
+
+---
